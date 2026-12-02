@@ -5,7 +5,7 @@ ENV PYTHONUNBUFFERED 1
 
 # base packages
 RUN apt-get update \
-  && apt-get install -y build-essential default-libmysqlclient-dev redis-tools
+  && apt-get install -y build-essential default-libmysqlclient-dev pkg-config redis-tools
 
 # Set the working directory
 WORKDIR /app

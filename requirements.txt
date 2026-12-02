@@ -22,6 +22,7 @@ gunicorn==21.2.0
 idna==3.6
 iniconfig==2.1.0
 more-itertools==10.2.0
+mysqlclient==2.2.5
 packaging==24.2
 pluggy==1.4.0
 pprintpp==0.4.0
@@ -29,7 +30,6 @@ promise==2.3
 pycountry==23.12.11
 pycountry-convert==0.7.2
 pycparser==2.22
-PyMySQL==1.1.0
 pytest==8.1.1
 pytest-cov==4.1.0
 pytest-mock==3.12.0
